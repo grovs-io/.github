@@ -1,24 +1,25 @@
 <a href="https://grovs.io">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://s3.eu-north-1.amazonaws.com/grovs.io/full-black.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://s3.eu-north-1.amazonaws.com/grovs.io/full-white.svg">
     <img src="https://s3.eu-north-1.amazonaws.com/grovs.io/full-black.svg" width="120" alt="Grovs">
   </picture>
 </a>
 
-### Open-source deep linking, attribution, analytics and engagement for mobile apps.
+### Self-hosted deep linking, analytics, push and in-app messaging for mobile apps.
 
-One SDK for iOS, Android, Flutter, React Native, Unity and web. Run it on your own servers or use the cloud.
+One SDK for iOS, Android, Flutter, React Native, Unity and web. Run it on your own servers or use grovs Cloud.
 
+<a href="https://github.com/grovs-io/self-host">Self-host</a> ·
 <a href="https://app.grovs.io">Cloud</a> ·
 <a href="https://docs.grovs.io">Docs</a> ·
-<a href="https://github.com/grovs-io/self-host">Self-host</a> ·
+<a href="https://grovs.io/trust">Trust &amp; Security</a> ·
 <a href="https://grovs.io/pricing">Pricing</a>
 
 <img src="assets/grovs.gif" alt="grovs: deep links, analytics, journeys, push and in-app messages" width="900" />
 
 ---
 
-Grovs does what an MMP does, deep links, install attribution and campaign analytics, without sharing your users' data with ad networks. There are no ad-network partnerships, no cross-app tracking and no probabilistic fingerprinting. The cloud service is paid by subscription and hosted in the EU; the self-hosted edition keeps everything on your infrastructure. [Why that matters.](https://www.grovs.io/blog/your-mmp-is-selling-your-users-data-i-read-the-privacy-policies-so-you-dont-have-to)
+Grovs is a self-hosted alternative to Branch.io, Countly, Braze and OneSignal for teams that want user data to stay in their own infrastructure (AWS, Azure, GCP or on-prem). **Grovs is not a paid-ad MMP** — it never sends install or conversion postbacks to Meta, Google Ads or TikTok, and does no cross-app tracking or probabilistic fingerprinting. The cloud service is paid by flat subscription and hosted in the EU; the self-hosted edition keeps everything in your own PostgreSQL and ClickHouse databases. [Why that matters.](https://www.grovs.io/blog/they-charge-you-to-know-where-installs-come-from)
 
 ## Features
 
@@ -110,16 +111,15 @@ The Community Edition images are built without the `ee/` code, so enterprise fea
 
 ## How it compares
 
-| | Branch | AppsFlyer | Grovs |
-|---|---|---|---|
-| Deep linking | Yes | No | Yes |
-| Attribution | Yes | Yes | Yes |
-| Campaign analytics | Limited | Yes | Yes |
-| Revenue tracking | No | Yes | Yes, Enterprise |
-| Open source | No | No | Yes, MIT core |
-| Self-hostable | No | No | Yes |
-| Data shared with ad networks | [Yes](https://branch.io/policies/privacy-policy/) | [Yes](https://www.appsflyer.com/privacy-policy/) | No |
-| Pricing | Contact sales | Contact sales | [Published](https://grovs.io/pricing) |
+| | Branch | Countly | Braze | Grovs |
+|---|---|---|---|---|
+| Deep linking & deferred deep links | Yes | No | No | Yes |
+| Analytics (events, sessions, retention) | Limited | Yes | Limited | Yes |
+| Push, in-app messages & journeys | No | Yes | Yes | Yes (Enterprise / Cloud) |
+| Open source (MIT core) | No | AGPL / custom | No | Yes |
+| Self-hostable in your own cloud | No | Yes | No | Yes |
+| Data shared with ad networks | [Yes](https://branch.io/policies/privacy-policy/) | No | No | No |
+| Pricing | Contact sales | Usage / custom | Contact sales | [Published](https://grovs.io/pricing) |
 
 ## Architecture
 
